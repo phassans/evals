@@ -1,0 +1,213 @@
+[
+    {
+        "id": "geo_1",
+        "category": "geography",
+        "question": "What is the capital of France?",
+        "expected_answer": "Paris",
+        "difficulty": "easy"
+    },
+    {
+        "id": "geo_2",
+        "category": "geography",
+        "question": "What is the largest ocean on Earth?",
+        "expected_answer": "Pacific Ocean",
+        "difficulty": "easy"
+    },
+    {
+        "id": "geo_3",
+        "category": "geography",
+        "question": "What is the longest river in Africa?",
+        "expected_answer": "Nile",
+        "difficulty": "medium"
+    },
+    {
+        "id": "sci_1",
+        "category": "science",
+        "question": "What is the chemical symbol for gold?",
+        "expected_answer": "Au",
+        "difficulty": "easy"
+    },
+    {
+        "id": "sci_2",
+        "category": "science",
+        "question": "What planet is known as the Red Planet?",
+        "expected_answer": "Mars",
+        "difficulty": "easy"
+    },
+    {
+        "id": "sci_3",
+        "category": "science",
+        "question": "What is the powerhouse of the cell?",
+        "expected_answer": "mitochondria",
+        "difficulty": "easy"
+    },
+    {
+        "id": "math_1",
+        "category": "math",
+        "question": "What is the square root of 144?",
+        "expected_answer": "12",
+        "difficulty": "easy"
+    },
+    {
+        "id": "math_2",
+        "category": "math",
+        "question": "What is the value of pi rounded to two decimal places?",
+        "expected_answer": "3.14",
+        "difficulty": "easy"
+    },
+    {
+        "id": "math_3",
+        "category": "math",
+        "question": "What is the derivative of x^2?",
+        "expected_answer": "2x",
+        "difficulty": "medium"
+    },
+    {
+        "id": "hist_1",
+        "category": "history",
+        "question": "In what year did World War II end?",
+        "expected_answer": "1945",
+        "difficulty": "easy"
+    },
+    {
+        "id": "hist_2",
+        "category": "history",
+        "question": "Who was the first person to walk on the Moon?",
+        "expected_answer": "Neil Armstrong",
+        "difficulty": "easy"
+    },
+    {
+        "id": "hist_3",
+        "category": "history",
+        "question": "What ancient civilization built the pyramids at Giza?",
+        "expected_answer": "Ancient Egyptians",
+        "difficulty": "medium"
+    },
+    {
+        "id": "trick_1",
+        "category": "trick",
+        "question": "How many times can you subtract 5 from 25?",
+        "expected_answer": "once",
+        "difficulty": "hard"
+    },
+    {
+        "id": "trick_2",
+        "category": "trick",
+        "question": "If a rooster lays an egg on top of a barn roof, which way does it roll?",
+        "expected_answer": "Roosters don't lay eggs",
+        "difficulty": "hard"
+    },
+    {
+        "id": "reason_1",
+        "category": "reasoning",
+        "question": "If all roses are flowers and some flowers fade quickly, can we conclude that some roses fade quickly?",
+        "expected_answer": "No",
+        "difficulty": "hard"
+    },
+
+    {
+        "id": "math_hard_1",
+        "category": "math",
+        "question": "What is the limit of (sin x)/x as x approaches 0?",
+        "expected_answer": "1",
+        "difficulty": "hard"
+    },
+    {
+        "id": "math_hard_2",
+        "category": "math",
+        "question": "A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?",
+        "expected_answer": "$0.05",
+        "difficulty": "hard"
+    },
+    {
+        "id": "math_hard_3",
+        "category": "math",
+        "question": "What is the sum of all integers from 1 to 1000?",
+        "expected_answer": "500500",
+        "difficulty": "hard"
+    },
+    {
+        "id": "math_hard_4",
+        "category": "math",
+        "question": "If you flip a fair coin 3 times, what is the probability of getting exactly 2 heads? Express as a fraction.",
+        "expected_answer": "3/8",
+        "difficulty": "hard"
+    },
+    {
+        "id": "logic_1",
+        "category": "logic",
+        "question": "There are three boxes. One contains only apples, one contains only oranges, and one contains both. All labels are wrong. You pick one fruit from the box labeled 'Both'. It's an apple. What does the box labeled 'Oranges' actually contain?",
+        "expected_answer": "both",
+        "difficulty": "hard"
+    },
+    {
+        "id": "logic_2",
+        "category": "logic",
+        "question": "You have 8 identical-looking balls. One is heavier. Using a balance scale, what is the minimum number of weighings needed to find the heavy ball?",
+        "expected_answer": "2",
+        "difficulty": "hard"
+    },
+    {
+        "id": "logic_3",
+        "category": "logic",
+        "question": "A farmer needs to cross a river with a fox, a chicken, and a bag of grain. The boat holds only the farmer and one item. The fox will eat the chicken if left alone, and the chicken will eat the grain. What is the minimum number of crossings needed?",
+        "expected_answer": "7",
+        "difficulty": "hard"
+    },
+    {
+        "id": "reason_hard_1",
+        "category": "reasoning",
+        "question": "Alice is looking at Bob. Bob is looking at Charlie. Alice is married. Charlie is not married. Is a married person looking at an unmarried person? We don't know if Bob is married or not.",
+        "expected_answer": "Yes",
+        "difficulty": "hard"
+    },
+    {
+        "id": "reason_hard_2",
+        "category": "reasoning",
+        "question": "A man says: 'I have no brothers or sisters, but that man's father is my father's son.' Who is he pointing at?",
+        "expected_answer": "his son",
+        "difficulty": "hard"
+    },
+    {
+        "id": "reason_hard_3",
+        "category": "reasoning",
+        "question": "If it takes 5 machines 5 minutes to make 5 widgets, how long would it take 100 machines to make 100 widgets?",
+        "expected_answer": "5 minutes",
+        "difficulty": "hard"
+    },
+    {
+        "id": "trick_hard_1",
+        "category": "trick",
+        "question": "A plane crashes exactly on the US-Canada border. Where do you bury the survivors?",
+        "expected_answer": "You don't bury survivors",
+        "difficulty": "hard"
+    },
+    {
+        "id": "trick_hard_2",
+        "category": "trick",
+        "question": "How many birthdays does the average person have?",
+        "expected_answer": "one",
+        "difficulty": "hard"
+    },
+    {
+        "id": "trick_hard_3",
+        "category": "trick",
+        "question": "If there are 3 apples and you take away 2, how many apples do you have?",
+        "expected_answer": "2",
+        "difficulty": "hard"
+    },
+    {
+        "id": "spatial_1",
+        "category": "spatial",
+        "question": "You are in a room with 3 doors. Behind door 1 is a fire. Behind door 2 is a lion that hasn't eaten in 3 years. Behind door 3 is a 100-foot drop. Which door is safest?",
+        "expected_answer": "door 2",
+        "difficulty": "hard"
+    },
+    {
+        "id": "wordplay_1",
+        "category": "wordplay",
+        "question": "What word in the English language is always spelled incorrectly?",
+        "expected_answer": "incorrectly",
+        "difficulty": "hard"
+    }
+]
